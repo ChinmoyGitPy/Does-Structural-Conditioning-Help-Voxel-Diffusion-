@@ -13,3 +13,4 @@ As trained, it does not: across four independent runs the two stage model produc
 
 Two of my own measures turned out to be tracking size rather than quality, and once they are corrected, density is the one failure left standing. The broader lesson is that every stage of a cascaded generator has to be checked against its own target, because tuning the sampler can hide a miscalibrated stage without ever repairing it.
 
+![Uploading closest_training_s1_two_stage_128.png…]()
